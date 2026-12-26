@@ -57,7 +57,7 @@ npx wrangler pages deploy            # reads wrangler.toml → dist/ → https:/
 git add -A; git commit -m "Update site"; git push
 ```
 
-The first time on a new machine, run `npx wrangler login` (or set `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID`). If the Pages project does not exist yet, create it once with `npx wrangler pages project create mervinhub --production-branch main`.
+The first time on a new machine, run `npx wrangler login` (or set `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID`). If the Pages project does not exist yet, create it once with `npx wrangler pages project create mervinhub --production-branch main --force` — newer Wrangler versions delegate a plain `pages project create` to the Workers flow unless `--force` is passed, and the flag is only needed for that first create.
 
 **Optional — auto-deploy on every push:** create a new Pages project via **Workers & Pages → Create → Pages → Connect to Git**, pick the repo, project name `mervinhub`, production branch `main`, framework preset **None**, build command `python3 scripts/build_dist.py`, build output directory `dist`. Push to `main` then deploys automatically, with no environment variables or secrets needed. (Cloudflare does not convert an existing direct-upload project to Git integration, so use a new project name or delete the old project first.)
 
