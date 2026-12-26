@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My List &amp; Continue Watching — MervinHub</title>
+  <meta name="description" content="Your saved movies and TV shows, plus Continue Watching history. Stored only in your browser — no account and no trackers.">
+  <meta name="theme-color" content="#09090f">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://image.tmdb.org" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="mylist-page-body">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <div class="page mylist-page" id="mylistRoot">
+      <div class="empty empty-small">
+        <span class="spinner spinner-lg" aria-hidden="true"></span>
+        <p>Loading your library…</p>
+      </div>
+    </div>
+    <noscript>
+      <div class="page">
+        <div class="empty">
+          <span class="empty-ico">!</span>
+          <h2>JavaScript is needed for My List</h2>
+          <p>Your saved titles and trailer history are stored in this browser and rendered locally. Enable JavaScript to see them.</p>
+        </div>
+      </div>
+    </noscript>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/catalog.js"></script>
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/mylist.js"></script>
+</body>
+</html>

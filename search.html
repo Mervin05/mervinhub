@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search — MervinHub</title>
+  <meta name="description" content="Search movies and TV shows on MervinHub by title, genre, cast member or year. Ad-free discovery with official trailers and legal watch links.">
+  <meta name="theme-color" content="#09090f">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://image.tmdb.org" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="search-page-body">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <div class="page search-page">
+      <div class="search-hero">
+        <div class="page-head">
+          <div class="page-head-copy">
+            <span class="eyebrow">Search</span>
+            <h1>What are you in the mood for?</h1>
+            <p class="page-sub">Search movies and TV shows by title, genre, cast member or year. No ads, no clutter &mdash; just your next watch.</p>
+          </div>
+        </div>
+        <form class="s-form" id="searchForm" role="search" action="search.html" method="get" autocomplete="off">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.7-3.7"/></svg>
+          <input id="searchInput" name="q" type="search" placeholder="Try &ldquo;Dune&rdquo;, &ldquo;comedy&rdquo;, &ldquo;Zendaya&rdquo;&hellip;" aria-label="Search movies and TV shows" autocomplete="off" spellcheck="false">
+          <input type="hidden" name="type" id="searchType" value="all">
+          <button type="submit">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.7-3.7"/></svg>
+            <span>Search</span>
+          </button>
+        </form>
+      </div>
+      <div id="searchMeta"></div>
+      <div id="searchResults"></div>
+      <div id="searchSuggest"></div>
+    </div>
+    <noscript>
+      <div class="page">
+        <div class="empty">
+          <span class="empty-ico">!</span>
+          <h2>JavaScript is needed to search MervinHub</h2>
+          <p>Search runs locally in your browser against the bundled catalog. Enable JavaScript to find movies and TV shows.</p>
+        </div>
+      </div>
+    </noscript>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/catalog.js"></script>
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/search.js"></script>
+</body>
+</html>

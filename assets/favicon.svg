@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MervinHub">
+  <defs>
+    <linearGradient id="mh-bg" x1="8" y1="4" x2="57" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a48bff"/>
+      <stop offset=".46" stop-color="#7b5cff"/>
+      <stop offset="1" stop-color="#4a31d6"/>
+    </linearGradient>
+    <radialGradient id="mh-shine" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(17 11) rotate(52) scale(34)">
+      <stop offset="0" stop-color="#fff" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#mh-bg)"/>
+  <rect width="64" height="64" rx="18" fill="url(#mh-shine)"/>
+  <path d="M25.5 18.4c0-2.3 2.5-3.7 4.4-2.5l21 13.6c1.8 1.2 1.8 3.8 0 5l-21 13.6c-1.9 1.2-4.4-.2-4.4-2.5V18.4Z" fill="#fff"/>
+</svg>

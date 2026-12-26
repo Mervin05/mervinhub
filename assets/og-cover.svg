@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="MervinHub — find your next favourite, without the noise.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#08080e"/>
+      <stop offset=".55" stop-color="#0d0b1d"/>
+      <stop offset="1" stop-color="#1a1140"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(930 130) rotate(120) scale(560 460)">
+      <stop offset="0" stop-color="#7b5cff" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#7b5cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(110 620) rotate(-48) scale(520 380)">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mark" x1="86" y1="66" x2="176" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a48bff"/>
+      <stop offset=".46" stop-color="#7b5cff"/>
+      <stop offset="1" stop-color="#4a31d6"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7b5cff"/>
+      <stop offset="1" stop-color="#46d369"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#000" flood-opacity=".45"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow1)"/>
+  <rect width="1200" height="630" fill="url(#glow2)"/>
+
+  <!-- decorative cinema frame -->
+  <g opacity=".5" transform="translate(812 82) rotate(7)">
+    <rect x="0" y="0" width="290" height="430" rx="26" fill="#12101f" stroke="#ffffff" stroke-opacity=".12"/>
+    <rect x="18" y="18" width="254" height="338" rx="16" fill="#1b1735"/>
+    <path d="M116 156c0-5 5.4-8.1 9.7-5.5l42.6 25.4c4.2 2.5 4.2 8.5 0 11L125.7 212.3c-4.3 2.6-9.7-.5-9.7-5.5V156Z" fill="#fff" fill-opacity=".92"/>
+    <rect x="18" y="376" width="156" height="13" rx="6.5" fill="#fff" fill-opacity=".72"/>
+    <rect x="18" y="398" width="104" height="10" rx="5" fill="#fff" fill-opacity=".26"/>
+  </g>
+  <g opacity=".36" transform="translate(1010 326) rotate(-9)">
+    <rect x="0" y="0" width="188" height="266" rx="20" fill="#17122f" stroke="#ffffff" stroke-opacity=".14"/>
+    <rect x="14" y="14" width="160" height="206" rx="12" fill="#2a1d63"/>
+    <circle cx="94" cy="117" r="26" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="3"/>
+    <path d="m86 104 20 13-20 13v-26Z" fill="#fff" fill-opacity=".7"/>
+  </g>
+
+  <!-- brand lockup -->
+  <g transform="translate(84 70)" filter="url(#shadow)">
+    <rect width="86" height="86" rx="25" fill="url(#mark)"/>
+    <path d="M35.5 24.5c0-3.2 3.5-5.1 6.2-3.5l27.5 18c2.6 1.7 2.6 5.4 0 7.1l-27.5 18c-2.7 1.6-6.2-.3-6.2-3.5v-36Z" fill="#fff"/>
+  </g>
+  <text x="192" y="130" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-2.6" fill="#fff">Mervin<tspan fill="#b7a4ff">Hub</tspan></text>
+
+  <!-- headline -->
+  <text x="84" y="292" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="82" font-weight="900" letter-spacing="-4.6" fill="#fff">Find your next</text>
+  <text x="84" y="380" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="82" font-weight="900" letter-spacing="-4.6" fill="#a48bff">favourite.</text>
+  <text x="84" y="436" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="28" font-weight="500" fill="#b9b9cf">Movies, TV shows and official trailers — without the noise.</text>
+
+  <!-- feature chips -->
+  <g font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="21" font-weight="700">
+    <g transform="translate(84 486)">
+      <rect width="158" height="48" rx="24" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".16"/>
+      <circle cx="28" cy="24" r="5" fill="#46d369"/>
+      <text x="44" y="31" fill="#eaeaf5">Ad-free</text>
+    </g>
+    <g transform="translate(256 486)">
+      <rect width="166" height="48" rx="24" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".16"/>
+      <circle cx="28" cy="24" r="5" fill="#a48bff"/>
+      <text x="44" y="31" fill="#eaeaf5">No pop-ups</text>
+    </g>
+    <g transform="translate(436 486)">
+      <rect width="204" height="48" rx="24" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".16"/>
+      <circle cx="28" cy="24" r="5" fill="#fbbf24"/>
+      <text x="44" y="31" fill="#eaeaf5">Official trailers</text>
+    </g>
+  </g>
+
+  <rect x="84" y="570" width="470" height="5" rx="2.5" fill="url(#bar)"/>
+  <text x="84" y="606" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="2.4" fill="#7f7f9a">MOVIES · TV · DISCOVERY</text>
+</svg>

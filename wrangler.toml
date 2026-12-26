@@ -1,0 +1,5 @@
+# Cloudflare Pages project config (used by `wrangler pages deploy`).
+# Build the publish folder first:  python scripts/build_dist.py
+name = "mervinhub"
+compatibility_date = "2026-12-27"
+pages_build_output_dir = "dist"
