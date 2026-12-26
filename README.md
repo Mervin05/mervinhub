@@ -45,29 +45,21 @@ For a production host, upload the folder as-is (GitHub Pages, Netlify, Cloudflar
 
 ## Deploy to GitHub + Cloudflare Pages
 
-The repo includes everything Cloudflare Pages needs: `scripts/build_dist.py` assembles only the public site into `dist/`, `_headers` sets security + cache headers, `404.html` is used automatically for unknown paths, and `wrangler.toml` targets a Pages project named `mervinhub`.
+**Live site: https://mervinhub.pages.dev** · **Repo: https://github.com/Mervin05/mervinhub**
 
-**1. Push to GitHub**
+The repo includes everything Cloudflare Pages needs: `scripts/build_dist.py` assembles only the public site into `dist/`, `_headers` sets security + cache headers, `404.html` is used automatically for unknown paths, and `wrangler.toml` targets the Cloudflare Pages project `mervinhub`.
 
-```powershell
-git remote add origin https://github.com/<you>/mervinhub.git
-git push -u origin main
-```
-
-**2a. Cloudflare Pages via dashboard (auto-deploy on every push)**
-
-1. In the Cloudflare dashboard go to **Workers & Pages → Create → Pages → Connect to Git** and pick the repo.
-2. Project name `mervinhub`, production branch `main`, framework preset **None**.
-3. Build command: `python3 scripts/build_dist.py` — Build output directory: `dist`.
-4. Save and Deploy. The site goes live at `https://mervinhub.pages.dev`, and every push to `main` redeploys it. No environment variables or secrets are needed.
-
-**2b. Or direct upload with Wrangler**
+**Redeploy after making changes** (the project is a Cloudflare Pages *direct upload* project):
 
 ```powershell
 python scripts/build_dist.py
-npx wrangler pages project create mervinhub --production-branch main
-npx wrangler pages deploy            # reads wrangler.toml → dist/
+npx wrangler pages deploy            # reads wrangler.toml → dist/ → https://mervinhub.pages.dev
+git add -A; git commit -m "Update site"; git push
 ```
+
+The first time on a new machine, run `npx wrangler login` (or set `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID`). If the Pages project does not exist yet, create it once with `npx wrangler pages project create mervinhub --production-branch main`.
+
+**Optional — auto-deploy on every push:** create a new Pages project via **Workers & Pages → Create → Pages → Connect to Git**, pick the repo, project name `mervinhub`, production branch `main`, framework preset **None**, build command `python3 scripts/build_dist.py`, build output directory `dist`. Push to `main` then deploys automatically, with no environment variables or secrets needed. (Cloudflare does not convert an existing direct-upload project to Git integration, so use a new project name or delete the old project first.)
 
 The site is plain static files: no Functions, no Worker script, no runtime environment variables, no API keys. `catalog.js` is committed, so Cloudflare's build never calls TMDB.
 
